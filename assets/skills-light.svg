@@ -1,0 +1,96 @@
+<svg width="900" height="256" viewBox="0 0 900 256" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Skill Tree and Technical Loadout">
+  <rect x="0.75" y="0.75" width="898.5" height="254.5" rx="20" fill="#FFFFFF" stroke="#E5E5EA" stroke-width="1.5"/>
+  
+    <g transform="translate(20, 20)">
+      <rect x="0" y="0" width="204" height="216" rx="16" fill="#F5F5F7" stroke="#ECECF0" stroke-width="1"/>
+      <rect x="14" y="14" width="6" height="26" rx="3" fill="#4285F4"/>
+      <text x="28" y="25" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.2" font-weight="700" fill="#1967D2" letter-spacing="0.6">CORE LANGUAGES</text>
+      <text x="28" y="40" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.2" fill="#86868B">Foundation &amp; Logic</text>
+      
+      <text x="14" y="68" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#1D1D1F">Python</text>
+      <text x="190" y="68" text-anchor="end" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#86868B">LV.82</text>
+      <rect x="14" y="75" width="176" height="6" rx="3" fill="#F2F2F7"/>
+      <rect x="14" y="75" width="144" height="6" rx="3" fill="#4285F4"/>
+      <text x="14" y="106" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#1D1D1F">C Programming</text>
+      <text x="190" y="106" text-anchor="end" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#86868B">LV.78</text>
+      <rect x="14" y="113" width="176" height="6" rx="3" fill="#F2F2F7"/>
+      <rect x="14" y="113" width="137" height="6" rx="3" fill="#4285F4"/>
+      <text x="14" y="144" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#1D1D1F">SQL</text>
+      <text x="190" y="144" text-anchor="end" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#86868B">LV.74</text>
+      <rect x="14" y="151" width="176" height="6" rx="3" fill="#F2F2F7"/>
+      <rect x="14" y="151" width="130" height="6" rx="3" fill="#4285F4"/>
+      <text x="14" y="182" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#1D1D1F">DSA (Active)</text>
+      <text x="190" y="182" text-anchor="end" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#86868B">LV.68</text>
+      <rect x="14" y="189" width="176" height="6" rx="3" fill="#F2F2F7"/>
+      <rect x="14" y="189" width="119" height="6" rx="3" fill="#4285F4"/>
+    </g>
+    <g transform="translate(238, 20)">
+      <rect x="0" y="0" width="204" height="216" rx="16" fill="#F5F5F7" stroke="#ECECF0" stroke-width="1"/>
+      <rect x="14" y="14" width="6" height="26" rx="3" fill="#EA4335"/>
+      <text x="28" y="25" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.2" font-weight="700" fill="#C5221F" letter-spacing="0.6">WEB &amp; FRONTEND</text>
+      <text x="28" y="40" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.2" fill="#86868B">Apple-Clean Interfaces</text>
+      
+      <text x="14" y="68" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#1D1D1F">TypeScript</text>
+      <text x="190" y="68" text-anchor="end" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#86868B">LV.76</text>
+      <rect x="14" y="75" width="176" height="6" rx="3" fill="#F2F2F7"/>
+      <rect x="14" y="75" width="133" height="6" rx="3" fill="#EA4335"/>
+      <text x="14" y="106" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#1D1D1F">Next.js / React</text>
+      <text x="190" y="106" text-anchor="end" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#86868B">LV.78</text>
+      <rect x="14" y="113" width="176" height="6" rx="3" fill="#F2F2F7"/>
+      <rect x="14" y="113" width="137" height="6" rx="3" fill="#EA4335"/>
+      <text x="14" y="144" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#1D1D1F">JavaScript (ES6+)</text>
+      <text x="190" y="144" text-anchor="end" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#86868B">LV.80</text>
+      <rect x="14" y="151" width="176" height="6" rx="3" fill="#F2F2F7"/>
+      <rect x="14" y="151" width="140" height="6" rx="3" fill="#EA4335"/>
+      <text x="14" y="182" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#1D1D1F">HTML5 &amp; CSS3</text>
+      <text x="190" y="182" text-anchor="end" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#86868B">LV.88</text>
+      <rect x="14" y="189" width="176" height="6" rx="3" fill="#F2F2F7"/>
+      <rect x="14" y="189" width="154" height="6" rx="3" fill="#EA4335"/>
+    </g>
+    <g transform="translate(456, 20)">
+      <rect x="0" y="0" width="204" height="216" rx="16" fill="#F5F5F7" stroke="#ECECF0" stroke-width="1"/>
+      <rect x="14" y="14" width="6" height="26" rx="3" fill="#FBBC04"/>
+      <text x="28" y="25" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.2" font-weight="700" fill="#A36B00" letter-spacing="0.6">AI, DATA &amp; MATH</text>
+      <text x="28" y="40" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.2" fill="#86868B">Insight &amp; Simulation</text>
+      
+      <text x="14" y="68" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#1D1D1F">Data Analysis (EDA)</text>
+      <text x="190" y="68" text-anchor="end" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#86868B">LV.72</text>
+      <rect x="14" y="75" width="176" height="6" rx="3" fill="#F2F2F7"/>
+      <rect x="14" y="75" width="126" height="6" rx="3" fill="#FBBC04"/>
+      <text x="14" y="106" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#1D1D1F">Jupyter Notebook</text>
+      <text x="190" y="106" text-anchor="end" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#86868B">LV.70</text>
+      <rect x="14" y="113" width="176" height="6" rx="3" fill="#F2F2F7"/>
+      <rect x="14" y="113" width="123" height="6" rx="3" fill="#FBBC04"/>
+      <text x="14" y="144" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#1D1D1F">ML Workflows</text>
+      <text x="190" y="144" text-anchor="end" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#86868B">LV.65</text>
+      <rect x="14" y="151" width="176" height="6" rx="3" fill="#F2F2F7"/>
+      <rect x="14" y="151" width="114" height="6" rx="3" fill="#FBBC04"/>
+      <text x="14" y="182" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#1D1D1F">KaTeX / mathjs</text>
+      <text x="190" y="182" text-anchor="end" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#86868B">LV.74</text>
+      <rect x="14" y="189" width="176" height="6" rx="3" fill="#F2F2F7"/>
+      <rect x="14" y="189" width="130" height="6" rx="3" fill="#FBBC04"/>
+    </g>
+    <g transform="translate(674, 20)">
+      <rect x="0" y="0" width="204" height="216" rx="16" fill="#F5F5F7" stroke="#ECECF0" stroke-width="1"/>
+      <rect x="14" y="14" width="6" height="26" rx="3" fill="#34A853"/>
+      <text x="28" y="25" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.2" font-weight="700" fill="#137333" letter-spacing="0.6">CRAFT &amp; TOOLING</text>
+      <text x="28" y="40" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.2" fill="#86868B">Shipping &amp; Workflow</text>
+      
+      <text x="14" y="68" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#1D1D1F">Git &amp; GitHub</text>
+      <text x="190" y="68" text-anchor="end" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#86868B">LV.80</text>
+      <rect x="14" y="75" width="176" height="6" rx="3" fill="#F2F2F7"/>
+      <rect x="14" y="75" width="140" height="6" rx="3" fill="#34A853"/>
+      <text x="14" y="106" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#1D1D1F">Vercel &amp; GH Pages</text>
+      <text x="190" y="106" text-anchor="end" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#86868B">LV.86</text>
+      <rect x="14" y="113" width="176" height="6" rx="3" fill="#F2F2F7"/>
+      <rect x="14" y="113" width="151" height="6" rx="3" fill="#34A853"/>
+      <text x="14" y="144" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#1D1D1F">Tailwind / Motion</text>
+      <text x="190" y="144" text-anchor="end" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#86868B">LV.76</text>
+      <rect x="14" y="151" width="176" height="6" rx="3" fill="#F2F2F7"/>
+      <rect x="14" y="151" width="133" height="6" rx="3" fill="#34A853"/>
+      <text x="14" y="182" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#1D1D1F">REST APIs</text>
+      <text x="190" y="182" text-anchor="end" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#86868B">LV.74</text>
+      <rect x="14" y="189" width="176" height="6" rx="3" fill="#F2F2F7"/>
+      <rect x="14" y="189" width="130" height="6" rx="3" fill="#34A853"/>
+    </g>
+</svg>

@@ -1,0 +1,104 @@
+<svg width="900" height="360" viewBox="0 0 900 360" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Featured Quests and Projects">
+  <defs><clipPath id="pcard0"><rect x="0" y="0" width="278" height="132" rx="16"/></clipPath><clipPath id="pcard1"><rect x="0" y="0" width="278" height="132" rx="16"/></clipPath><clipPath id="pcard2"><rect x="0" y="0" width="278" height="132" rx="16"/></clipPath><clipPath id="pcard3"><rect x="0" y="0" width="278" height="132" rx="16"/></clipPath><clipPath id="pcard4"><rect x="0" y="0" width="278" height="132" rx="16"/></clipPath><clipPath id="pcard5"><rect x="0" y="0" width="278" height="132" rx="16"/></clipPath></defs>
+  <rect x="0.75" y="0.75" width="898.5" height="358.5" rx="20" fill="#161B22" stroke="#2A303B" stroke-width="1.5"/>
+
+  <g transform="translate(22, 24)">
+    <text x="0" y="14" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" font-weight="700" fill="#F5F5F7" letter-spacing="-0.3">Featured Quests</text>
+    <text x="132" y="14" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#7C828D">— Shipped projects, simulators &amp; full-stack builds</text>
+    <circle cx="810" cy="10" r="4" fill="#4285F4"/>
+    <circle cx="824" cy="10" r="4" fill="#EA4335"/>
+    <circle cx="838" cy="10" r="4" fill="#FBBC04"/>
+    <circle cx="852" cy="10" r="4" fill="#34A853"/>
+  </g>
+  
+    <g transform="translate(20, 62)">
+      <g clip-path="url(#pcard0)">
+        <rect x="0" y="0" width="278" height="132" fill="#14171F"/>
+        <rect x="0" y="0" width="278" height="4" fill="#34A853"/>
+      </g>
+      <rect x="0.5" y="0.5" width="277" height="131" rx="16" stroke="#222731" stroke-width="1"/>
+      <text x="16" y="26" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5" font-weight="700" fill="#7C828D" letter-spacing="0.6">MAIN QUEST · 01</text>
+      <rect x="190" y="12" width="74" height="20" rx="10" fill="#142B1E"/>
+      <text x="227" y="25.5" text-anchor="middle" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="8.8" font-weight="700" fill="#81C995">LIVE / SIH</text>
+      <text x="16" y="54" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" font-weight="700" fill="#F5F5F7" letter-spacing="-0.3">Vedicare</text>
+      <text x="16" y="76" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.8" fill="#A1A1A6">Healthcare web &amp; full-stack platform</text>
+      <text x="16" y="92" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.8" fill="#A1A1A6">built with TypeScript, Python &amp; Vercel.</text>
+      <text x="16" y="116" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.2" font-weight="600" fill="#81C995">TypeScript · Python</text>
+      <text x="262" y="116" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#7C828D">↗</text>
+    </g>
+    <g transform="translate(311, 62)">
+      <g clip-path="url(#pcard1)">
+        <rect x="0" y="0" width="278" height="132" fill="#14171F"/>
+        <rect x="0" y="0" width="278" height="4" fill="#4285F4"/>
+      </g>
+      <rect x="0.5" y="0.5" width="277" height="131" rx="16" stroke="#222731" stroke-width="1"/>
+      <text x="16" y="26" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5" font-weight="700" fill="#7C828D" letter-spacing="0.6">MAIN QUEST · 02</text>
+      <rect x="190" y="12" width="74" height="20" rx="10" fill="#17253B"/>
+      <text x="227" y="25.5" text-anchor="middle" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="8.8" font-weight="700" fill="#8AB4F8">LIVE DEMO</text>
+      <text x="16" y="54" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" font-weight="700" fill="#F5F5F7" letter-spacing="-0.3">CircuitMinds</text>
+      <text x="16" y="76" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.8" fill="#A1A1A6">AI-powered circuit analysis simulator</text>
+      <text x="16" y="92" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.8" fill="#A1A1A6">(KCL, KVL, Supermesh, KaTeX, Material 3).</text>
+      <text x="16" y="116" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.2" font-weight="600" fill="#8AB4F8">Next.js 15 · React 19</text>
+      <text x="262" y="116" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#7C828D">↗</text>
+    </g>
+    <g transform="translate(602, 62)">
+      <g clip-path="url(#pcard2)">
+        <rect x="0" y="0" width="278" height="132" fill="#14171F"/>
+        <rect x="0" y="0" width="278" height="4" fill="#4285F4"/>
+      </g>
+      <rect x="0.5" y="0.5" width="277" height="131" rx="16" stroke="#222731" stroke-width="1"/>
+      <text x="16" y="26" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5" font-weight="700" fill="#7C828D" letter-spacing="0.6">SIDE QUEST · 03</text>
+      <rect x="190" y="12" width="74" height="20" rx="10" fill="#17253B"/>
+      <text x="227" y="25.5" text-anchor="middle" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="8.8" font-weight="700" fill="#8AB4F8">LIVE DEMO</text>
+      <text x="16" y="54" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" font-weight="700" fill="#F5F5F7" letter-spacing="-0.3">Circuit Visualizer 3D</text>
+      <text x="16" y="76" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.8" fill="#A1A1A6">Apple-inspired interactive 3D</text>
+      <text x="16" y="92" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.8" fill="#A1A1A6">555-Timer multivibrator visualization.</text>
+      <text x="16" y="116" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.2" font-weight="600" fill="#8AB4F8">Next.js 16 · TS</text>
+      <text x="262" y="116" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#7C828D">↗</text>
+    </g>
+    <g transform="translate(20, 208)">
+      <g clip-path="url(#pcard3)">
+        <rect x="0" y="0" width="278" height="132" fill="#14171F"/>
+        <rect x="0" y="0" width="278" height="4" fill="#FBBC04"/>
+      </g>
+      <rect x="0.5" y="0.5" width="277" height="131" rx="16" stroke="#222731" stroke-width="1"/>
+      <text x="16" y="26" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5" font-weight="700" fill="#7C828D" letter-spacing="0.6">MAIN QUEST · 04</text>
+      <rect x="190" y="12" width="74" height="20" rx="10" fill="#332910"/>
+      <text x="227" y="25.5" text-anchor="middle" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="8.8" font-weight="700" fill="#FDD663">DEPLOYED</text>
+      <text x="16" y="54" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" font-weight="700" fill="#F5F5F7" letter-spacing="-0.3">ConstructAI</text>
+      <text x="16" y="76" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.8" fill="#A1A1A6">AI/ML construction intelligence web app</text>
+      <text x="16" y="92" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.8" fill="#A1A1A6">deployed on Vercel (private repo).</text>
+      <text x="16" y="116" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.2" font-weight="600" fill="#FDD663">Python · HTML · JS</text>
+      <text x="262" y="116" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#7C828D">↗</text>
+    </g>
+    <g transform="translate(311, 208)">
+      <g clip-path="url(#pcard4)">
+        <rect x="0" y="0" width="278" height="132" fill="#14171F"/>
+        <rect x="0" y="0" width="278" height="4" fill="#EA4335"/>
+      </g>
+      <rect x="0.5" y="0.5" width="277" height="131" rx="16" stroke="#222731" stroke-width="1"/>
+      <text x="16" y="26" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5" font-weight="700" fill="#7C828D" letter-spacing="0.6">SIDE QUEST · 05</text>
+      <rect x="190" y="12" width="74" height="20" rx="10" fill="#341B1B"/>
+      <text x="227" y="25.5" text-anchor="middle" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="8.8" font-weight="700" fill="#F28B82">GH PAGES</text>
+      <text x="16" y="54" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" font-weight="700" fill="#F5F5F7" letter-spacing="-0.3">Lens &amp; Light 2025</text>
+      <text x="16" y="76" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.8" fill="#A1A1A6">Responsive university photography</text>
+      <text x="16" y="92" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.8" fill="#A1A1A6">contest platform with live validation.</text>
+      <text x="16" y="116" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.2" font-weight="600" fill="#F28B82">HTML5 · CSS3 · JS</text>
+      <text x="262" y="116" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#7C828D">↗</text>
+    </g>
+    <g transform="translate(602, 208)">
+      <g clip-path="url(#pcard5)">
+        <rect x="0" y="0" width="278" height="132" fill="#14171F"/>
+        <rect x="0" y="0" width="278" height="4" fill="#34A853"/>
+      </g>
+      <rect x="0.5" y="0.5" width="277" height="131" rx="16" stroke="#222731" stroke-width="1"/>
+      <text x="16" y="26" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5" font-weight="700" fill="#7C828D" letter-spacing="0.6">HUB · 06</text>
+      <rect x="190" y="12" width="74" height="20" rx="10" fill="#142B1E"/>
+      <text x="227" y="25.5" text-anchor="middle" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="8.8" font-weight="700" fill="#81C995">LIVE SITE</text>
+      <text x="16" y="54" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" font-weight="700" fill="#F5F5F7" letter-spacing="-0.3">Personal Portfolio</text>
+      <text x="16" y="76" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.8" fill="#A1A1A6">Interactive site featuring a built-in</text>
+      <text x="16" y="92" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.8" fill="#A1A1A6">macOS terminal CLI &amp; presentation deck.</text>
+      <text x="16" y="116" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.2" font-weight="600" fill="#81C995">Vanilla JS · CSS3</text>
+      <text x="262" y="116" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#7C828D">↗</text>
+    </g>
+</svg>

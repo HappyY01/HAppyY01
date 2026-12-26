@@ -1,0 +1,32 @@
+<svg width="900" height="106" viewBox="0 0 900 106" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Achievements and Milestones">
+  <rect x="0.75" y="0.75" width="898.5" height="104.5" rx="20" fill="#161B22" stroke="#2A303B" stroke-width="1.5"/>
+  
+    <g transform="translate(20, 18)">
+      <rect x="0" y="0" width="204" height="70" rx="14" fill="#14171F" stroke="#222731" stroke-width="1"/>
+      <rect x="14" y="16" width="38" height="38" rx="11" fill="#332910"/>
+      <path d="M26 26h14v4a7 7 0 0 1-14 0v-4zm-4 1h4v3a3 3 0 0 1-4-3zm18 0h4a3 3 0 0 1-4 3v-3zm-9 10v5m-5 0h10" stroke="#FDD663" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+      <text x="64" y="31" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5" font-weight="700" fill="#FDD663" letter-spacing="0.6">ACHIEVEMENT</text>
+      <text x="64" y="49" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.8" font-weight="600" fill="#F5F5F7">SIH Hackathon Build</text>
+    </g>
+    <g transform="translate(238, 18)">
+      <rect x="0" y="0" width="204" height="70" rx="14" fill="#14171F" stroke="#222731" stroke-width="1"/>
+      <rect x="14" y="16" width="38" height="38" rx="11" fill="#142B1E"/>
+      <path d="M33 24c4 3 5 8 5 12l-5 2-5-2c0-4 1-9 5-12zm-5 11l-3 3m13-3l3 3m-8 0v4" stroke="#81C995" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" fill="none"/><circle cx="33" cy="31" r="1.8" fill="#81C995"/>
+      <text x="64" y="31" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5" font-weight="700" fill="#81C995" letter-spacing="0.6">DEPLOYED</text>
+      <text x="64" y="49" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.8" font-weight="600" fill="#F5F5F7">Vercel &amp; GH Pages</text>
+    </g>
+    <g transform="translate(456, 18)">
+      <rect x="0" y="0" width="204" height="70" rx="14" fill="#14171F" stroke="#222731" stroke-width="1"/>
+      <rect x="14" y="16" width="38" height="38" rx="11" fill="#17253B"/>
+      <path d="M33 24l9 5-9 5-9-5 9-5zm-9 9l9 5 9-5m-18 4.5l9 5 9-5" stroke="#8AB4F8" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+      <text x="64" y="31" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5" font-weight="700" fill="#8AB4F8" letter-spacing="0.6">UI CRAFT</text>
+      <text x="64" y="49" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.8" font-weight="600" fill="#F5F5F7">Apple × Material 3</text>
+    </g>
+    <g transform="translate(674, 18)">
+      <rect x="0" y="0" width="204" height="70" rx="14" fill="#14171F" stroke="#222731" stroke-width="1"/>
+      <rect x="14" y="16" width="38" height="38" rx="11" fill="#341B1B"/>
+      <rect x="23" y="29" width="20" height="12" rx="6" stroke="#F28B82" stroke-width="1.8" fill="none"/><path d="M27.5 35h4m-2-2v4" stroke="#F28B82" stroke-width="1.6" stroke-linecap="round"/><circle cx="37.5" cy="33.5" r="1.2" fill="#F28B82"/><circle cx="39.5" cy="36.2" r="1.2" fill="#F28B82"/>
+      <text x="64" y="31" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5" font-weight="700" fill="#F28B82" letter-spacing="0.6">DIFFICULTY</text>
+      <text x="64" y="49" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.8" font-weight="600" fill="#F5F5F7">Max Mode Enjoyer</text>
+    </g>
+</svg>

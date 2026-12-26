@@ -1,0 +1,51 @@
+<svg width="900" height="190" viewBox="0 0 900 190" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="The High-Difficulty Mindset">
+  <rect x="0.75" y="0.75" width="898.5" height="188.5" rx="20" fill="#161B22" stroke="#2A303B" stroke-width="1.5"/>
+
+  <g transform="translate(22, 24)">
+    <circle cx="6" cy="9" r="4" fill="#EA4335"/>
+    <circle cx="19" cy="9" r="4" fill="#FBBC04"/>
+    <circle cx="32" cy="9" r="4" fill="#34A853"/>
+    <circle cx="45" cy="9" r="4" fill="#4285F4"/>
+    <text x="60" y="14" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" font-weight="700" fill="#F5F5F7" letter-spacing="-0.3">The High-Difficulty Mindset</text>
+    <text x="278" y="14" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#7C828D">— Why playing games on max difficulty makes me a better engineer</text>
+    <rect x="752" y="-2" width="104" height="22" rx="11" fill="#341B1B"/>
+    <text x="804" y="13" text-anchor="middle" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" font-weight="700" fill="#F28B82" letter-spacing="0.5">PLAYSTYLE: HARD</text>
+  </g>
+  
+    <g transform="translate(20, 62)">
+      <rect x="0" y="0" width="204" height="108" rx="14" fill="#14171F" stroke="#222731" stroke-width="1"/>
+      <rect x="14" y="14" width="28" height="20" rx="10" fill="#17253B"/>
+      <text x="28" y="28" text-anchor="middle" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" font-weight="700" fill="#8AB4F8">01</text>
+      <circle cx="186" cy="24" r="3.5" fill="#4285F4"/>
+      <text x="14" y="54" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.2" font-weight="700" fill="#F5F5F7" letter-spacing="0.4">PATTERN RECOGNITION</text>
+      <text x="14" y="75" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" fill="#A1A1A6">Reading boss tells sharpens</text>
+      <text x="14" y="92" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" fill="#A1A1A6">debugging &amp; systems design.</text>
+    </g>
+    <g transform="translate(238, 62)">
+      <rect x="0" y="0" width="204" height="108" rx="14" fill="#14171F" stroke="#222731" stroke-width="1"/>
+      <rect x="14" y="14" width="28" height="20" rx="10" fill="#341B1B"/>
+      <text x="28" y="28" text-anchor="middle" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" font-weight="700" fill="#F28B82">02</text>
+      <circle cx="186" cy="24" r="3.5" fill="#EA4335"/>
+      <text x="14" y="54" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.2" font-weight="700" fill="#F5F5F7" letter-spacing="0.4">CALM ITERATION</text>
+      <text x="14" y="75" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" fill="#A1A1A6">Wiping 20× builds composure.</text>
+      <text x="14" y="92" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" fill="#A1A1A6">Every error log is a retry loop.</text>
+    </g>
+    <g transform="translate(456, 62)">
+      <rect x="0" y="0" width="204" height="108" rx="14" fill="#14171F" stroke="#222731" stroke-width="1"/>
+      <rect x="14" y="14" width="28" height="20" rx="10" fill="#332910"/>
+      <text x="28" y="28" text-anchor="middle" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" font-weight="700" fill="#FDD663">03</text>
+      <circle cx="186" cy="24" r="3.5" fill="#FBBC04"/>
+      <text x="14" y="54" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.2" font-weight="700" fill="#F5F5F7" letter-spacing="0.4">LOADOUT OPTIMIZATION</text>
+      <text x="14" y="75" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" fill="#A1A1A6">Min-maxing builds refines how</text>
+      <text x="14" y="92" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" fill="#A1A1A6">I tune UI, APIs &amp; algorithms.</text>
+    </g>
+    <g transform="translate(674, 62)">
+      <rect x="0" y="0" width="204" height="108" rx="14" fill="#14171F" stroke="#222731" stroke-width="1"/>
+      <rect x="14" y="14" width="28" height="20" rx="10" fill="#142B1E"/>
+      <text x="28" y="28" text-anchor="middle" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" font-weight="700" fill="#81C995">04</text>
+      <circle cx="186" cy="24" r="3.5" fill="#34A853"/>
+      <text x="14" y="54" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.2" font-weight="700" fill="#F5F5F7" letter-spacing="0.4">SHIP THE RUN</text>
+      <text x="14" y="75" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" fill="#A1A1A6">Side quests are fun, but beating</text>
+      <text x="14" y="92" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" fill="#A1A1A6">the stage means shipping live.</text>
+    </g>
+</svg>
